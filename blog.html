@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Blog</title>
+    <link rel="stylesheet" href="blog.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <h1>My Simple Blog</h1>
+          <p class="lead">
+            A tiny, single-file blog built with HTML, CSS & JavaScript
+          </p>
+        </div>
+      </header>
+
+      <div class="layout">
+        <main>
+          <section class="card">
+            <h2 style="margin-top: 0">Create a Post</h2>
+            <div>
+              <label for="title">Title</label>
+              <input id="title" type="text" placeholder="Post title" />
+            </div>
+            <div style="margin-top: 10px">
+              <label for="content">Content</label>
+              <textarea
+                id="content"
+                placeholder="Write something... (supports basic line breaks)"
+              ></textarea>
+            </div>
+            <div class="row">
+              <button id="publish">Publish</button>
+              <button id="clear" class="ghost">Clear</button>
+              <div style="flex: 1"></div>
+              <div class="small">
+                Posts are saved locally in your browser (localStorage).
+              </div>
+            </div>
+          </section>
+
+          <section style="margin-top: 18px">
+            <h2 style="margin: 0 0 12px 0">Posts</h2>
+            <div id="posts" class="posts"></div>
+          </section>
+        </main>
+
+        <aside class="sidebar">
+          <div class="card">
+            <div class="search">
+              <label for="q">Search</label>
+              <input
+                id="q"
+                type="text"
+                placeholder="Search titles or content"
+              />
+            </div>
+            <div style="margin-top: 10px">
+              <h3 style="margin: 0 0 8px 0">Quick Tips</h3>
+              <ul
+                style="
+                  margin: 0;
+                  padding-left: 18px;
+                  color: var(--muted);
+                  font-size: 14px;
+                "
+              >
+                <li>Use short titles</li>
+                <li>Your posts stay in this browser only</li>
+                <li>Refresh will keep posts because of localStorage</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 12px; text-align: center">
+            <div class="small">
+              Made with ❤️ • Single HTML file • No backend
+            </div>
+          </div>
+        </aside>
+      </div>
+<script src="blog.js"></script>
+  </body>
+</html>
